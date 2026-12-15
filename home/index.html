@@ -43,6 +43,22 @@
     <div id="app">
       {{ message }}
     </div>
+
+    <h1>Example 'v-for' to create images and text</h1>
+    <p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
+
+    <div id="app">
+      <div>
+        <figure v-for="x in manyFoods">
+          <img v-bind:src="x.url">
+          <figcaption>{{ x.name }}</figcaption>
+        </figure>
+      </div>
+
+
+    </div>
+
+
     <!-- HOME -->
 
     <section id="home" class="my-card home">
@@ -254,7 +270,7 @@
     <p>&copy; <span id="current-year">2026</span> CM Baldemor. All rights reserved.</p>
 
   </footer>
-  
+
   <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
   <script src="js/vue.js"></script>
 </body>
