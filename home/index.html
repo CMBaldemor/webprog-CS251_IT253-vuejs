@@ -1,21 +1,261 @@
 <!DOCTYPE html>
+
 <html>
+
 <head>
-  <title>My first Vue page</title>
-  <link rel="stylesheet" href="css/style.css?version=0.1">
+  <title>CM Baldemor | Portfolio</title>
+  <link rel="icon" href="assets/star.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/vue.js"></script>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
 </head>
+
 <body>
+  <!-- HEADER -->
 
-<h1>Vue Example</h1>
+  <header class="my-header">
+    <div class="brand">
+      <img src="assets/star.png" alt="">
+      <h1>CM Baldemor</h1>
+    </div>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="my-nav" id="site-navigation" aria-label="Main navigation">
+      <button class="drawer-close" aria-label="Close menu">&times;</button>
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <div class="nav-overlay"></div>
 
-<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+  <!-- MAIN CONTENT -->
 
-<div id="app">
-  {{ message }}
-</div>
+  <main>
+    <h1>Vue Example</h1>
 
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script src="js/vue.js"></script>
+    <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".
+    </p>
 
+    <div id="app">
+      {{ message }}
+    </div>
+    <!-- HOME -->
+
+    <section id="home" class="my-card home">
+      <div class="home-content">
+        <h1>Hi, I'm <span class="accent">Charles Matthew Baldemor!</span></h1>
+        <p class="subtitle">IT Student &bull; Developer &bull; Creator</p>
+        <p class="description">Welcome to my portfolio! Explore my projects, learn more about me, and feel free
+          to get in touch.</p>
+        <div class="home-buttons">
+          <a href="#about" class="btn btn-primary">About Me</a>
+          <a href="#projects" class="btn btn-secondary">View Projects</a>
+        </div>
+      </div>
+      <div class="home-visual">
+        <img src="gallery/pfp.jpg" alt="Charles outdoors" class="floating-art">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about" class="about">
+
+      <!--ABOUT TEXT-->
+
+      <div class="my-card about-text">
+        <h2>About Me</h2>
+        <p>I'm an Information Technology student from Pasay City who enjoys exploring technology, creativity,
+          and design. I'm interested in game development, graphic design, and programming, and I have
+          experience designing websites using OutSystems. Outside of academics, I enjoy playing video games,
+          watching movies and online videos, and playing the piano. I'm also interested in learning new
+          skills, trying new things, and finding opportunities to improve myself.</p>
+        <p>My goal is to become successful in my chosen career, achieve financial stability, and live a
+          comfortable life. My dream is to create projects such as a game or software project that other
+          people can enjoy and appreciate. I'm always looking to learn, build, and improve!</p>
+      </div>
+
+      <!--ABOUT EDUCATION/ACCOMPLISHMENTS-->
+
+      <div class="about-education my-card">
+        <h3>Education</h3>
+        <ol>
+          <li>Padre Burgos Elementary School <span class="badge">2012-2015</span></li>
+          <li>Timoteo Paez Elementary School <span class="badge">2015-2018</span></li>
+          <li>Pasay City National Science High School <span class="badge">2018-2021</span></li>
+          <li>Pasay City East High School <span class="badge">2021-2025</span></li>
+          <li>Asia Pacific College <span class="badge">2025-Present</span></li>
+        </ol>
+        <h3>Achievements</h3>
+        <ol>
+          <li><span class="badge">DOST-SEI Undergraduate Scholar</span></li>
+        </ol>
+      </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects" class="projects">
+      <div class="section-heading">
+        <hr>
+        <h2>Projects</h2>
+        <hr>
+      </div>
+      <div class="project-grid">
+        <a href="https://edulab05.outsystemsenterprise.com/Groove/" target="_blank" rel="noopener noreferrer">
+          <article class="project-card my-card">
+            <img class="project-image" src="assets/groove.png">
+            <div class="project-content">
+              <span class="project-tag">Web Development</span>
+              <h3>Groove Music Shop</h3>
+              <p>A responsive web app built with Outsystems.</p>
+            </div>
+          </article>
+        </a>
+        <a href="https://www.facebook.com/share/p/1EGTmqzhLY/" target="_blank" rel="noopener noreferrer">
+          <article class="project-card my-card">
+            <img class="project-image" src="assets/ppt logo.webp">
+            <div class="project-content">
+              <span class="project-tag">Graphic Design</span>
+              <h3>Powerpoint Collection</h3>
+              <p>A collection of presentations, posters, and artworks, made inside Microsoft Powerpoint
+              </p>
+            </div>
+          </article>
+        </a>
+        <a href="https://www.google.com/search?q=minesweeper" target="_blank" rel="noopener noreferrer">
+          <article class="project-card my-card">
+            <img class="project-image" src="assets/seasweeper.png">
+            <div class="project-content">
+              <span class="project-tag">Programming</span>
+              <h3>Seasweeper</h3>
+              <p>A reverse minesweeper style game where you collect trash from the ocean.</p>
+            </div>
+          </article>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+
+    <section id="gallery" class="gallery">
+      <div class="section-heading">
+        <hr>
+        <h2>Gallery</h2>
+        <hr>
+      </div>
+      <ul class="gallery-masonry">
+        <li class="gallery-card">
+          <img src="gallery/momprince.jpeg" loading="lazy">
+          <div class="gallery-caption">
+            <span>Mom Agee and Prince</span>
+          </div>
+        </li>
+        <li class="gallery-card">
+          <img src="gallery/it253.png" loading="lazy">
+          <div class="gallery-caption">
+            <span>Hangout with IT253</span>
+          </div>
+        </li>
+        <li class="gallery-card">
+          <img src="gallery/holden.jpg" loading="lazy">
+          <div class="gallery-caption">
+            <span>Pizza with Holden</span>
+          </div>
+        </li>
+        <li class="gallery-card">
+          <img src="gallery/cl.jpg" loading="lazy">
+          <div class="gallery-caption">
+            <span>Selfie with Clem and Liz</span>
+          </div>
+        </li>
+        <li class="gallery-card">
+          <img src="gallery/resort.jpg" loading="lazy">
+          <div class="gallery-caption">
+            <span>Me at Conrad Hotel</span>
+          </div>
+        </li>
+        <li class="gallery-card">
+          <img src="gallery/cert.jpg" loading="lazy">
+          <div class="gallery-caption">
+            <span>Honor Student</span>
+          </div>
+        </li>
+        <li class="gallery-card">
+          <img src="gallery/family.jpeg" loading="lazy">
+          <div class="gallery-caption">
+            <span>Baldemor Family</span>
+          </div>
+        </li>
+        <li class="gallery-card">
+          <img src="gallery/kids.jpg" loading="lazy">
+          <div class="gallery-caption">
+            <span>Me and the boys, and girl</span>
+          </div>
+        </li>
+        <li class="gallery-card">
+          <img src="gallery/nanay.jpg" loading="lazy">
+          <div class="gallery-caption">
+            <span>Nanay at Baclaran</span>
+          </div>
+        </li>
+        <li class="gallery-card">
+          <img src="gallery/mamdani.jpg" loading="lazy">
+          <div class="gallery-caption">
+            <span>Zohran Mamdani</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" aria-hidden="true">
+      <div class="lightbox-wrapper">
+        <header class="lightbox-header">
+          <span class="lightbox-title"></span>
+          <button type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
+        </header>
+        <div class="lightbox-body">
+          <img src="" alt="">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- CONTACT -->
+
+  <footer id="contact" class="contact my-footer">
+    <div class="section-heading">
+      <h2>Contact Me</h2>
+    </div>
+    <div class="social-links">
+      <a href="https://github.com/CMBaldemor" target="_blank" rel="noopener noreferrer" class="social-btn icon-btn"
+        aria-label="Visit my GitHub">
+        <img src="assets/github-brands-solid-full.svg" alt="GitHub">
+      </a>
+      <a href="https://www.facebook.com/CMBaldemor/" target="_blank" rel="noopener noreferrer"
+        class="social-btn icon-btn" aria-label="Visit my Facebook">
+        <img src="assets/facebook-brands-solid-full.svg" alt="Facebook">
+      </a>
+      <a href="mailto:cnbaldemor@student.apc.edu.ph" class="social-btn icon-btn" aria-label="Send email">
+        <img src="assets/envelope-solid-full.svg" alt="Email">
+      </a>
+      <a href="https://www.linkedin.com/in/charles-matthew-baldemor-b93190378/" target="_blank"
+        rel="noopener noreferrer" class="social-btn icon-btn" aria-label="LinkedIn">
+        <img src="assets/linkedin-brands-solid-full.svg" alt="LinkedIn">
+      </a>
+    </div>
+    <p>&copy; <span id="current-year">2026</span> CM Baldemor. All rights reserved.</p>
+
+  </footer>
 </body>
+
 </html>
