@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="banana">
     <h2>{{ name }}</h2>
     <p>{{ message }}</p>
   </div>
@@ -17,7 +17,7 @@ export default {
 </script>
 
 <style>
-    #app > div {
+    .banana {
     border: dashed black 1px;
     display: inline-block;
     margin: 10px;
